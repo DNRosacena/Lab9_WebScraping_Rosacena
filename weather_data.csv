@@ -1,0 +1,10 @@
+timestamp,city,forecast_date,temperature,temperature_min,temperature_max,condition,wind,humidity,pressure,visibility,dew_point,feels_like
+2026-05-03 14:31:47,Manila,N/A,33 °C,41 °C,Cloudy.,37 / 27 °C,20 km/h,↑,1011 mbar,13 km,22 °C,41 °C
+2026-05-03 14:31:47,Manila,N/A,33 °C,41 °C,Overcast.,37 / 26 °C,18 km/h,↑,1011 mbar,13 km,22 °C,41 °C
+2026-05-03 14:31:47,Manila,N/A,33 °C,42 °C,Passing showers. Cloudy.,36 / 27 °C,21 km/h,↑,1011 mbar,13 km,22 °C,41 °C
+2026-05-03 14:31:57,Manila,N/A,33 °C,41 °C,Cloudy.,37 / 27 °C,20 km/h,↑,1011 mbar,13 km,22 °C,41 °C
+2026-05-03 14:31:57,Manila,N/A,33 °C,41 °C,Overcast.,37 / 26 °C,18 km/h,↑,1011 mbar,13 km,22 °C,41 °C
+2026-05-03 14:31:57,Manila,N/A,33 °C,42 °C,Passing showers. Cloudy.,36 / 27 °C,21 km/h,↑,1011 mbar,13 km,22 °C,41 °C
+2026-05-03 14:32:07,Manila,N/A,33 °C,41 °C,Cloudy.,37 / 27 °C,20 km/h,↑,1011 mbar,13 km,22 °C,41 °C
+2026-05-03 14:32:07,Manila,N/A,33 °C,41 °C,Overcast.,37 / 26 °C,18 km/h,↑,1011 mbar,13 km,22 °C,41 °C
+2026-05-03 14:32:07,Manila,N/A,33 °C,42 °C,Passing showers. Cloudy.,36 / 27 °C,21 km/h,↑,1011 mbar,13 km,22 °C,41 °C
